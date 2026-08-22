@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CineSearch</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">🎬 CineSearch</h1>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#" id="trendingLink">Trending</a></li>
+                <li><a href="#" id="favouritesLink">Favourites</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero">
+            <h2>Find Your Next Movie</h2>
+
+            <p>
+                Search thousands of movies and discover your next favourite.
+            </p>
+
+            <div class="search-box">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search for a movie..."
+    >
+
+    <select id="typeFilter">
+        <option value="">All Types</option>
+        <option value="movie">Movies</option>
+        <option value="series">Series</option>
+        <option value="episode">Episodes</option>
+    </select>
+
+    <input
+        type="number"
+        id="yearFilter"
+        placeholder="Year"
+        min="1900"
+        max="2026"
+    >
+    <select id="sortFilter">
+    <option value="">Default</option>
+    <option value="newest">Year: Newest</option>
+    <option value="oldest">Year: Oldest</option>
+    <option value="az">Title: A-Z</option>
+    <option value="za">Title: Z-A</option>
+</select>
+    <button id="searchBtn">
+        🔍 Search
+    </button>
+
+</div>
+        </section>
+
+
+        <!-- Movies Section -->
+        <section class="movies-section">
+
+            <h2>Popular Movies</h2>
+
+            <div id="movieContainer" class="movie-container">
+
+                <!-- Movie cards will be added here using JavaScript -->
+
+            </div>
+            <div class="load-more-container">
+    <button id="loadMoreBtn" class="load-more-btn">
+        Load More Movies
+    </button>
+</div>
+
+        </section>
+
+    </main>
+
+
+   <!-- Trailer Modal -->
+<div id="trailerModal" class="trailer-modal">
+
+    <div class="trailer-content">
+
+        <button id="closeTrailer" class="close-trailer">
+            ✕
+        </button>
+
+        <div class="trailer-video-container">
+            <iframe
+                id="trailerFrame"
+                src=""
+                title="Movie Trailer"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- JavaScript -->
+<script src="js/script.js"></script>
+
+</body>
+</html>

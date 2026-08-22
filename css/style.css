@@ -1,0 +1,556 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #171717;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 26px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e50914;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.7),
+        rgba(0, 0, 0, 0.9)
+    );
+}
+
+.hero h2 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   SEARCH
+========================= */
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-box input {
+    width: 450px;
+    padding: 15px 18px;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 6px;
+    background: #e50914;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #b20710;
+}
+
+
+/* =========================
+   MOVIES SECTION
+========================= */
+
+.movies-section {
+    padding: 50px;
+}
+
+.movies-section h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+
+/* =========================
+   MOVIE GRID
+========================= */
+
+.movie-container {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fill,
+        minmax(190px, 1fr)
+    );
+
+    gap: 25px;
+}
+
+
+/* =========================
+   MOVIE CARD
+========================= */
+
+.movie-card {
+    background: #1b1b1b;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+
+    transition:
+        transform 0.3s,
+        box-shadow 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.movie-card h3 {
+    font-size: 17px;
+    padding: 15px 15px 5px;
+}
+
+.movie-card p {
+    color: #aaa;
+    padding: 3px 15px;
+}
+
+
+/* =========================
+   FAVOURITE BUTTON
+========================= */
+
+.favorite-btn {
+    margin: 15px;
+    padding: 10px 12px;
+
+    width: calc(100% - 30px);
+
+    border: none;
+    border-radius: 5px;
+
+    background: #292929;
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.favorite-btn:hover {
+    background: #e50914;
+}
+
+
+/* =========================
+   MOVIE DETAILS
+========================= */
+
+.movie-details {
+    padding: 60px 30px;
+}
+
+.details-card {
+    max-width: 1000px;
+    margin: auto;
+
+    display: flex;
+    gap: 40px;
+
+    background: #1b1b1b;
+
+    padding: 35px;
+
+    border-radius: 12px;
+}
+
+.details-card img {
+    width: 300px;
+    height: 450px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+}
+
+.details-info {
+    flex: 1;
+}
+
+.details-info h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.details-info p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.details-info strong {
+    color: white;
+}
+
+.details-info button {
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #e50914;
+    color: white;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   NO RESULTS
+========================= */
+
+.no-results {
+    color: #aaa;
+    font-size: 18px;
+    padding: 30px 0;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero h2 {
+        font-size: 32px;
+    }
+
+    .search-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-box input {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .search-box button {
+        width: 150px;
+    }
+
+    .movies-section {
+        padding: 30px 20px;
+    }
+
+    .movie-container {
+        grid-template-columns: repeat(
+            2,
+            1fr
+        );
+
+        gap: 15px;
+    }
+
+    .movie-card img {
+        height: 230px;
+    }
+
+    .details-card {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .details-card img {
+        width: 250px;
+        height: 375px;
+    }
+
+    .details-info {
+        text-align: center;
+    }
+}
+
+
+@media (max-width: 450px) {
+
+    .movie-container {
+        grid-template-columns: 1fr;
+    }
+
+    .movie-card img {
+        height: 400px;
+    }
+
+}
+.load-more-container {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.load-more-btn {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 6px;
+    background: #e50914;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.load-more-btn:hover {
+    background: #b20710;
+}
+
+.load-more-btn:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+.search-box select,
+.search-box input[type="number"] {
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-box select {
+    background: white;
+    color: #222;
+}
+
+.search-box input[type="number"] {
+    width: 110px;
+}
+/* =========================
+   TRAILER BUTTON
+========================= */
+
+.trailer-btn {
+    margin: 0 15px 15px;
+    padding: 11px 15px;
+
+    width: calc(100% - 30px);
+
+    border: 1px solid #e50914;
+    border-radius: 6px;
+
+    background: transparent;
+    color: white;
+
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.trailer-btn:hover {
+    background: #e50914;
+    transform: scale(1.02);
+}
+
+
+/* =========================
+   TRAILER MODAL
+========================= */
+
+.trailer-modal {
+    display: none;
+
+    position: fixed;
+    z-index: 9999;
+
+    left: 0;
+    top: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.88);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.trailer-modal.active {
+    display: flex;
+}
+
+
+/* =========================
+   TRAILER CONTENT
+========================= */
+
+.trailer-content {
+    position: relative;
+
+    width: 90%;
+    max-width: 1000px;
+
+    background: #171717;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 15px 50px rgba(0, 0, 0, 0.8);
+}
+
+
+/* =========================
+   CLOSE BUTTON
+========================= */
+
+.close-trailer {
+    position: absolute;
+
+    top: -45px;
+    right: 0;
+
+    width: 38px;
+    height: 38px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #e50914;
+    color: white;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.close-trailer:hover {
+    background: #b20710;
+    transform: scale(1.1);
+}
+
+
+/* =========================
+   TRAILER VIDEO
+========================= */
+
+.trailer-video-container {
+    position: relative;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+
+    border-radius: 6px;
+}
+
+.trailer-video-container iframe {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+}
+
+
+/* =========================
+   TRAILER RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .trailer-content {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .close-trailer {
+        top: -42px;
+        right: 0;
+    }
+
+}
